@@ -19,7 +19,9 @@
     # with. 'unsafe-inline' is required because this site deliberately inlines
     # its CSS and JS into one file — it weakens CSP against inline injection
     # but still blocks loading any EXTERNAL script we didn't authorise.
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://avatars.githubusercontent.com; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+    # New Relic Browser: js-agent.newrelic.com serves the agent script and
+    # *.nr-data.net receives the data (bam.nr-data.net = US, bam.eu01 = EU).
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://js-agent.newrelic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://avatars.githubusercontent.com; connect-src 'self' https://api.web3forms.com https://bam.nr-data.net https://*.nr-data.net; form-action 'self' https://api.web3forms.com; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
 
     # Force HTTPS for two years, including subdomains.
     Strict-Transport-Security = "max-age=63072000; includeSubDomains; preload"
