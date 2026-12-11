@@ -1,0 +1,58 @@
+# Static site — no build step needed.
+[build]
+  publish = "."
+  command = ""
+
+# ---------------------------------------------------------------------------
+# Security headers.
+#
+# This is a static site: no server code, no database, no login, no sessions,
+# no user data at rest. That removes most of the usual attack surface, so the
+# remaining risks are client-side (injection, clickjacking, MIME confusion,
+# data leaking via referrer) and these headers address those directly.
+# ---------------------------------------------------------------------------
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Only allow resources from places we actually use. Blocks injected
+    # third-party scripts, which is the main defence if markup is ever tampered
+    # with. 'unsafe-inline' is required because this site deliberately inlines
+    # its CSS and JS into one file — it weakens CSP against inline injection
+    # but still blocks loading any EXTERNAL script we didn't authorise.
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://avatars.githubusercontent.com; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+
+    # Force HTTPS for two years, including subdomains.
+    Strict-Transport-Security = "max-age=63072000; includeSubDomains; preload"
+
+    # Stop the page being framed (clickjacking). frame-ancestors above is the
+    # modern equivalent; this covers older browsers.
+    X-Frame-Options = "DENY"
+
+    # Don't let browsers guess content types.
+    X-Content-Type-Options = "nosniff"
+
+    # Don't leak the full URL to third parties.
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+    # Explicitly refuse hardware/API access this site never needs.
+    Permissions-Policy = "geolocation=(), microphone=(), camera=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=(), interest-cohort=()"
+
+    # Legacy XSS filter for old browsers.
+    X-XSS-Protection = "1; mode=block"
+
+    # Limit cross-origin resource sharing of this document.
+    Cross-Origin-Opener-Policy = "same-origin"
+    Cross-Origin-Resource-Policy = "same-origin"
+
+    # Don't advertise the stack.
+    X-Powered-By = ""
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/*.xml"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

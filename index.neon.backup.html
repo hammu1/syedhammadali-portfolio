@@ -1,0 +1,1502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Syed Hammad Ali — AI QA Automation Engineer | Karachi, Pakistan</title>
+<meta name="description" content="Syed Hammad Ali — AI QA Automation Engineer with 5+ years building autonomous test agents, MCP-driven Playwright automation, LLM benchmarking and JMeter performance suites. Karachi, Pakistan.">
+<meta name="author" content="Syed Hammad Ali">
+<meta name="keywords" content="QA Automation Engineer, AI QA Engineer, SQA, Playwright, MCP Servers, Claude API, JMeter, Postman, TestRail, Azure DevOps, LangSmith, Karachi">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0a0a0f">
+<link rel="canonical" href="https://syedhammadali.netlify.app/">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Syed Hammad Ali">
+<meta property="og:url" content="https://syedhammadali.netlify.app/">
+<meta property="og:title" content="Syed Hammad Ali — AI QA Automation Engineer">
+<meta property="og:description" content="5+ years in QA. Building autonomous AI test agents, MCP-driven Playwright automation, LLM quality benchmarking and enterprise performance suites.">
+<meta property="og:image" content="https://avatars.githubusercontent.com/u/43512789?v=4">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Syed Hammad Ali — AI QA Automation Engineer">
+<meta name="twitter:description" content="5+ years in QA. Autonomous AI test agents, MCP + Playwright automation, LLM benchmarking, JMeter performance engineering.">
+<meta name="twitter:image" content="https://avatars.githubusercontent.com/u/43512789?v=4">
+
+<!-- Inline SVG favicon: no extra request, no 404 -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a0a0f'/><text x='50' y='68' font-family='monospace' font-size='52' font-weight='bold' fill='%2300e5ff' text-anchor='middle'>H</text></svg>">
+<link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a0a0f'/><text x='50' y='68' font-family='monospace' font-size='52' font-weight='bold' fill='%2300e5ff' text-anchor='middle'>H</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #0a0a0f;
+    --surface: #11111a;
+    --surface2: #161625;
+    --border: #1e1e2e;
+    --accent: #00e5ff;
+    --accent2: #7c3aed;
+    --accent3: #10b981;
+    --text: #e2e8f0;
+    --muted: #64748b;
+    --font-display: 'Syne', system-ui, sans-serif;
+    --font-mono: 'DM Mono', ui-monospace, monospace;
+    --nav-h: 68px;
+  }
+
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-display);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Hide native cursor ONLY where a custom cursor can actually work.
+     Touch devices and coarse pointers keep their normal cursor. */
+  @media (hover: hover) and (pointer: fine) {
+    body.custom-cursor { cursor: none; }
+    body.custom-cursor a,
+    body.custom-cursor button { cursor: none; }
+  }
+
+  /* Accessibility: visible keyboard focus everywhere */
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  .skip-link {
+    position: absolute; left: 50%; transform: translateX(-50%) translateY(-200%);
+    background: var(--accent); color: #000;
+    font-family: var(--font-mono); font-size: 0.8rem; font-weight: 500;
+    padding: 0.7rem 1.4rem; border-radius: 0 0 8px 8px;
+    text-decoration: none; z-index: 10000;
+    transition: transform 0.2s;
+  }
+  .skip-link:focus { transform: translateX(-50%) translateY(0); }
+
+  /* Custom cursor */
+  .cursor, .cursor-ring { display: none; }
+  @media (hover: hover) and (pointer: fine) {
+    .cursor {
+      display: block;
+      width: 10px; height: 10px;
+      background: var(--accent);
+      border-radius: 50%;
+      position: fixed; top: 0; left: 0;
+      pointer-events: none; z-index: 9999;
+      transition: transform 0.15s ease;
+      mix-blend-mode: screen;
+    }
+    .cursor-ring {
+      display: block;
+      width: 36px; height: 36px;
+      border: 1px solid rgba(0,229,255,0.4);
+      border-radius: 50%;
+      position: fixed; top: 0; left: 0;
+      pointer-events: none; z-index: 9998;
+      transition: transform 0.15s ease, opacity 0.2s ease;
+    }
+  }
+
+  /* Grid background */
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    background-image:
+      linear-gradient(rgba(0,229,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,229,255,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none; z-index: 0;
+  }
+
+  /* Glow orbs */
+  .orb { position: fixed; border-radius: 50%; filter: blur(120px); pointer-events: none; z-index: 0; }
+  .orb1 { width: 500px; height: 500px; background: rgba(0,229,255,0.07); top: -100px; left: -100px; }
+  .orb2 { width: 400px; height: 400px; background: rgba(124,58,237,0.07); bottom: 0; right: 0; }
+
+  /* ---------- NAV ---------- */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 1rem;
+    padding: 1.1rem 3rem;
+    min-height: var(--nav-h);
+    background: rgba(10,10,15,0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+    z-index: 100;
+    transition: box-shadow 0.3s, background 0.3s;
+  }
+  nav.scrolled { box-shadow: 0 8px 30px rgba(0,0,0,0.5); background: rgba(10,10,15,0.95); }
+
+  .nav-logo {
+    font-size: 1.1rem; font-weight: 800; letter-spacing: -0.03em;
+    color: var(--accent); text-decoration: none;
+    display: flex; align-items: baseline; gap: 0.6rem;
+    flex-shrink: 0;
+  }
+  .nav-logo:hover { opacity: 0.8; }
+  .logo-mark {
+    background: linear-gradient(95deg, var(--accent), #7dd3fc);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent; color: var(--accent);
+  }
+  .logo-domain {
+    font-family: var(--font-mono); font-size: 0.68rem; font-weight: 400;
+    color: var(--muted); letter-spacing: 0.02em;
+    padding-left: 0.6rem; border-left: 1px solid var(--border);
+  }
+  @media (max-width: 1080px) { .logo-domain { display: none; } }
+
+  .nav-links { display: flex; gap: 2rem; align-items: center; }
+  .nav-links a {
+    font-family: var(--font-mono); font-size: 0.72rem;
+    color: var(--muted); text-decoration: none;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    transition: color 0.2s; position: relative;
+    padding: 0.35rem 0; white-space: nowrap;
+  }
+  .nav-links a::after {
+    content: ''; position: absolute;
+    left: 0; right: 0; bottom: -2px; height: 1px;
+    background: var(--accent);
+    transform: scaleX(0); transform-origin: left;
+    transition: transform 0.25s ease;
+  }
+  .nav-links a:hover { color: var(--accent); }
+  .nav-links a:hover::after { transform: scaleX(1); }
+  /* Scroll-spy active state */
+  .nav-links a.active { color: var(--accent); }
+  .nav-links a.active::after { transform: scaleX(1); }
+
+  .nav-cta {
+    display: flex; align-items: center; gap: 0.6rem; flex-shrink: 0;
+  }
+  .nav-icon-btn {
+    width: 34px; height: 34px;
+    display: inline-flex; align-items: center; justify-content: center;
+    border: 1px solid var(--border); border-radius: 8px;
+    color: var(--muted); text-decoration: none;
+    transition: all 0.2s; background: transparent;
+  }
+  .nav-icon-btn:hover { color: var(--accent); border-color: rgba(0,229,255,0.4); transform: translateY(-1px); }
+  .nav-icon-btn svg { width: 16px; height: 16px; fill: currentColor; }
+
+  /* Hamburger — the original site had NO mobile nav at all */
+  .nav-toggle {
+    display: none;
+    width: 40px; height: 40px;
+    background: transparent; border: 1px solid var(--border);
+    border-radius: 8px; cursor: pointer;
+    align-items: center; justify-content: center;
+    flex-direction: column; gap: 5px; flex-shrink: 0;
+  }
+  .nav-toggle span {
+    display: block; width: 18px; height: 1.5px;
+    background: var(--accent); border-radius: 2px;
+    transition: transform 0.28s ease, opacity 0.2s ease;
+  }
+  .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex; align-items: center;
+    padding: calc(var(--nav-h) + 4rem) 3rem 4rem;
+    position: relative; z-index: 1;
+    max-width: 1200px; margin: 0 auto;
+  }
+  .hero-inner { max-width: 820px; width: 100%; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    font-family: var(--font-mono); font-size: 0.7rem;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--accent); border: 1px solid rgba(0,229,255,0.3);
+    padding: 0.4rem 1rem; border-radius: 100px;
+    margin-bottom: 2rem;
+    animation: fadeUp 0.6s ease both;
+  }
+  .hero-badge::before {
+    content: ''; width: 6px; height: 6px;
+    background: var(--accent); border-radius: 50%;
+    animation: pulse 2s infinite;
+    flex-shrink: 0;
+  }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+  .hero h1 {
+    font-size: clamp(2.6rem, 7vw, 5.5rem);
+    font-weight: 800; line-height: 0.95;
+    letter-spacing: -0.04em;
+    animation: fadeUp 0.6s 0.1s ease both;
+  }
+  .hero h1 .line2 { color: var(--accent); display: block; }
+  .hero-role {
+    font-family: var(--font-mono); font-size: clamp(0.8rem, 2vw, 0.95rem);
+    color: var(--accent3); margin-top: 1.1rem;
+    letter-spacing: 0.06em;
+    animation: fadeUp 0.6s 0.15s ease both;
+  }
+  .hero-sub {
+    font-family: var(--font-mono); font-size: 0.88rem;
+    color: var(--muted); margin-top: 1.1rem; line-height: 1.8;
+    max-width: 580px;
+    animation: fadeUp 0.6s 0.2s ease both;
+  }
+  .hero-actions {
+    display: flex; gap: 0.8rem; margin-top: 2.5rem; flex-wrap: wrap;
+    animation: fadeUp 0.6s 0.3s ease both;
+  }
+  .btn-primary, .btn-outline {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    font-family: var(--font-display); font-size: 0.85rem;
+    padding: 0.85rem 1.75rem; border-radius: 6px;
+    text-decoration: none; letter-spacing: 0.02em;
+    transition: all 0.2s; white-space: nowrap;
+  }
+  .btn-primary { background: var(--accent); color: #000; font-weight: 700; border: 1px solid var(--accent); }
+  .btn-primary:hover { background: #fff; border-color: #fff; transform: translateY(-2px); }
+  .btn-outline { border: 1px solid var(--border); color: var(--text); font-weight: 600; }
+  .btn-outline:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+  .btn-primary svg, .btn-outline svg { width: 15px; height: 15px; fill: currentColor; flex-shrink: 0; }
+
+  /* Prominent live-site badge */
+  .hero-site {
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    margin-top: 2.5rem; text-decoration: none;
+    font-family: var(--font-mono); font-size: 0.78rem;
+    padding: 0.6rem 1.1rem; border-radius: 100px;
+    background: linear-gradient(95deg, rgba(0,229,255,0.12), rgba(124,58,237,0.12));
+    border: 1px solid rgba(0,229,255,0.35);
+    transition: all 0.25s;
+    animation: fadeUp 0.6s 0.35s ease both;
+    max-width: 100%; flex-wrap: wrap;
+  }
+  .hero-site:hover {
+    border-color: var(--accent);
+    box-shadow: 0 0 24px rgba(0,229,255,0.18);
+    transform: translateY(-2px);
+  }
+  .hero-site-dot {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: var(--accent3); flex-shrink: 0;
+    box-shadow: 0 0 8px var(--accent3);
+    animation: pulse 2s infinite;
+  }
+  .hero-site-label {
+    color: var(--accent3); text-transform: uppercase;
+    letter-spacing: 0.14em; font-size: 0.64rem;
+  }
+  .hero-site-url { color: var(--text); font-weight: 500; overflow-wrap: anywhere; }
+
+  .hero-stats {
+    display: flex; gap: 2.75rem; margin-top: 3rem; flex-wrap: wrap;
+    animation: fadeUp 0.6s 0.4s ease both;
+  }
+  .stat-num {
+    font-size: 2.2rem; font-weight: 800; color: var(--accent);
+    letter-spacing: -0.04em; line-height: 1;
+  }
+  .stat-label {
+    font-family: var(--font-mono); font-size: 0.65rem;
+    color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em;
+    margin-top: 0.35rem;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ---------- SECTIONS ---------- */
+  section { position: relative; z-index: 1; }
+  /* Offset anchors so headings clear the fixed navbar */
+  section[id], div[id="home"] { scroll-margin-top: var(--nav-h); }
+
+  .container { max-width: 1200px; margin: 0 auto; padding: 6rem 3rem; }
+  .section-label {
+    font-family: var(--font-mono); font-size: 0.7rem;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 0.75rem;
+  }
+  .section-title {
+    font-size: clamp(1.9rem, 4vw, 3rem);
+    font-weight: 800; letter-spacing: -0.03em; line-height: 1.05;
+  }
+  .section-intro {
+    font-family: var(--font-mono); font-size: 0.82rem;
+    color: var(--muted); line-height: 1.8;
+    max-width: 620px; margin-top: 1rem;
+  }
+  .divider { height: 1px; background: var(--border); margin: 0 3rem; }
+
+  /* ---------- SKILLS ---------- */
+  .skills-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1px; background: var(--border);
+    border: 1px solid var(--border); border-radius: 12px;
+    overflow: hidden; margin-top: 3rem;
+  }
+  .skill-card { background: var(--surface); padding: 2rem; transition: background 0.2s; }
+  .skill-card:hover { background: var(--surface2); }
+  .skill-card-icon {
+    width: 38px; height: 38px;
+    background: rgba(0,229,255,0.1); border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem; margin-bottom: 1rem;
+  }
+  .skill-card h3 {
+    font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--muted); margin-bottom: 0.9rem;
+  }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .tag {
+    font-family: var(--font-mono); font-size: 0.68rem;
+    background: rgba(0,229,255,0.06); border: 1px solid rgba(0,229,255,0.15);
+    color: var(--text); padding: 0.25rem 0.6rem; border-radius: 4px;
+    transition: all 0.2s;
+  }
+  .tag:hover { background: rgba(0,229,255,0.15); color: var(--accent); }
+  .tag.accent { background: rgba(124,58,237,0.1); border-color: rgba(124,58,237,0.3); }
+  .tag.accent:hover { background: rgba(124,58,237,0.22); color: #c4b5fd; }
+  .tag.green { background: rgba(16,185,129,0.1); border-color: rgba(16,185,129,0.3); }
+  .tag.green:hover { background: rgba(16,185,129,0.22); color: #6ee7b7; }
+
+  /* ---------- AI SECTION ---------- */
+  .ai-section {
+    background: var(--surface);
+    border: 1px solid var(--border); border-radius: 16px;
+    padding: 3rem; margin-top: 3rem;
+    position: relative; overflow: hidden;
+  }
+  .ai-section::after {
+    content: 'AI';
+    position: absolute; right: -20px; top: -30px;
+    font-size: 10rem; font-weight: 800;
+    color: rgba(0,229,255,0.03); pointer-events: none;
+    letter-spacing: -0.05em;
+  }
+  .ai-lead {
+    font-family: var(--font-mono); font-size: 0.85rem;
+    color: var(--muted); max-width: 640px; line-height: 1.8;
+    position: relative;
+  }
+  .ai-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 2rem; margin-top: 2.5rem; position: relative;
+  }
+  .ai-item-icon { font-size: 1.5rem; margin-bottom: 0.75rem; }
+  .ai-item h4 { font-size: 0.9rem; font-weight: 700; margin-bottom: 0.45rem; }
+  .ai-item p { font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); line-height: 1.7; }
+  .ai-item .ai-stack {
+    font-family: var(--font-mono); font-size: 0.64rem;
+    color: var(--accent); margin-top: 0.6rem;
+    letter-spacing: 0.06em; text-transform: uppercase;
+  }
+
+  /* ---------- EXPERIENCE ---------- */
+  .exp-list { margin-top: 3rem; display: flex; flex-direction: column; gap: 1rem; }
+  .exp-item {
+    background: var(--surface);
+    border: 1px solid var(--border); border-radius: 12px;
+    padding: 2.5rem; position: relative; overflow: hidden;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .exp-item::before {
+    content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+    width: 3px; background: var(--accent);
+    opacity: 0; transition: opacity 0.2s;
+  }
+  .exp-item:hover { border-color: rgba(0,229,255,0.3); }
+  .exp-item:hover::before { opacity: 1; }
+  .exp-header {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.5rem;
+  }
+  .exp-title { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.02em; }
+  .exp-company { color: var(--accent); font-size: 0.9rem; font-weight: 600; margin-top: 0.25rem; }
+  .exp-meta { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+  .exp-date {
+    font-family: var(--font-mono); font-size: 0.7rem;
+    color: var(--muted); letter-spacing: 0.08em;
+    background: var(--border); padding: 0.3rem 0.8rem; border-radius: 100px;
+    white-space: nowrap;
+  }
+  .current-badge {
+    font-family: var(--font-mono); font-size: 0.65rem;
+    background: rgba(0,229,255,0.1); border: 1px solid rgba(0,229,255,0.3);
+    color: var(--accent); padding: 0.25rem 0.7rem; border-radius: 100px;
+    letter-spacing: 0.1em; white-space: nowrap;
+  }
+  .exp-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.65rem; }
+  .exp-bullets li {
+    font-family: var(--font-mono); font-size: 0.8rem;
+    color: var(--muted); line-height: 1.7;
+    padding-left: 1.3rem; position: relative;
+  }
+  .exp-bullets li::before {
+    content: '→'; position: absolute; left: 0;
+    color: var(--accent); font-size: 0.72rem;
+  }
+  .exp-stack {
+    display: flex; flex-wrap: wrap; gap: 0.35rem;
+    margin-top: 1.5rem; padding-top: 1.25rem;
+    border-top: 1px dashed var(--border);
+  }
+
+  /* ---------- PROJECTS ---------- */
+  .proj-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.25rem; margin-top: 3rem;
+  }
+  .proj-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 1.85rem;
+    display: flex; flex-direction: column;
+    transition: border-color 0.2s, transform 0.2s;
+    position: relative; overflow: hidden;
+  }
+  .proj-card:hover { border-color: rgba(0,229,255,0.35); transform: translateY(-3px); }
+  .proj-top {
+    display: flex; align-items: flex-start; justify-content: space-between;
+    gap: 0.75rem; margin-bottom: 0.9rem;
+  }
+  .proj-icon {
+    width: 38px; height: 38px; flex-shrink: 0;
+    background: rgba(0,229,255,0.1); border-radius: 9px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.15rem;
+  }
+  .proj-org {
+    font-family: var(--font-mono); font-size: 0.6rem;
+    color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase;
+    border: 1px solid var(--border); border-radius: 100px;
+    padding: 0.22rem 0.6rem; white-space: nowrap;
+  }
+  .proj-card h3 {
+    font-size: 1.02rem; font-weight: 700; letter-spacing: -0.02em;
+    margin-bottom: 0.55rem; line-height: 1.3;
+  }
+  .proj-card p {
+    font-family: var(--font-mono); font-size: 0.73rem;
+    color: var(--muted); line-height: 1.75; flex-grow: 1;
+  }
+  .proj-outcome {
+    font-family: var(--font-mono); font-size: 0.7rem;
+    color: var(--accent3); margin-top: 0.9rem;
+    display: flex; gap: 0.45rem; align-items: flex-start; line-height: 1.6;
+  }
+  .proj-outcome::before { content: '✓'; flex-shrink: 0; font-weight: bold; }
+  .proj-stack { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 1.15rem; }
+
+  .proj-note {
+    font-family: var(--font-mono); font-size: 0.7rem;
+    color: var(--muted); line-height: 1.7;
+    margin-top: 2rem; padding: 1.1rem 1.35rem;
+    border: 1px dashed var(--border); border-radius: 10px;
+    background: rgba(17,17,26,0.5);
+  }
+  .proj-note strong { color: var(--text); font-family: var(--font-display); }
+
+  /* ---------- CREDENTIALS ---------- */
+  .cred-layout {
+    display: grid; grid-template-columns: 1.4fr 1fr;
+    gap: 2.5rem; margin-top: 3rem; align-items: start;
+  }
+  .cred-heading {
+    font-family: var(--font-mono); font-size: 0.7rem;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 1.25rem;
+  }
+  .cert-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 0.9rem;
+  }
+  .cert-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px; padding: 1.4rem;
+    transition: all 0.2s;
+  }
+  .cert-card:hover { border-color: rgba(0,229,255,0.3); transform: translateY(-2px); }
+  .cert-card-icon { color: var(--accent); font-size: 1.15rem; margin-bottom: 0.7rem; }
+  .cert-card p { font-size: 0.8rem; font-weight: 600; line-height: 1.45; }
+
+  .edu-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px; padding: 1.4rem; margin-bottom: 0.9rem;
+    transition: all 0.2s;
+  }
+  .edu-card:hover { border-color: rgba(16,185,129,0.3); }
+  .edu-degree { font-size: 0.85rem; font-weight: 700; line-height: 1.4; }
+  .edu-school { font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent3); margin-top: 0.35rem; }
+  .edu-year { font-family: var(--font-mono); font-size: 0.66rem; color: var(--muted); margin-top: 0.3rem; letter-spacing: 0.08em; }
+
+  .lang-list { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 0.25rem; }
+  .lang-row {
+    display: flex; justify-content: space-between; align-items: center;
+    font-family: var(--font-mono); font-size: 0.73rem;
+    padding: 0.7rem 1rem;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+  }
+  .lang-row span:last-child { color: var(--muted); font-size: 0.66rem; }
+
+  /* ---------- CONTACT ---------- */
+  .contact-section {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; padding: 4rem 3rem;
+    text-align: center;
+  }
+  .contact-email {
+    font-size: clamp(1.05rem, 3.2vw, 2rem);
+    font-weight: 800; letter-spacing: -0.02em;
+    color: var(--accent); text-decoration: none;
+    display: block; margin: 1.5rem auto;
+    transition: opacity 0.2s;
+    overflow-wrap: break-word; max-width: 100%;
+  }
+  .contact-email:hover { opacity: 0.7; }
+  .contact-detail { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); line-height: 1.8; }
+  .contact-links { display: flex; justify-content: center; gap: 0.7rem; flex-wrap: wrap; margin-top: 1.75rem; }
+  .contact-link {
+    font-family: var(--font-mono); font-size: 0.75rem;
+    color: var(--muted); text-decoration: none;
+    border: 1px solid var(--border); padding: 0.6rem 1.2rem;
+    border-radius: 6px; transition: all 0.2s;
+    display: inline-flex; align-items: center; gap: 0.45rem;
+  }
+  .contact-link:hover { color: var(--accent); border-color: rgba(0,229,255,0.4); transform: translateY(-2px); }
+  .contact-link svg { width: 14px; height: 14px; fill: currentColor; flex-shrink: 0; }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    text-align: center; padding: 2.25rem 1.5rem;
+    border-top: 1px solid var(--border);
+    font-family: var(--font-mono); font-size: 0.7rem;
+    color: var(--muted); position: relative; z-index: 1;
+    line-height: 1.8;
+  }
+  footer a { color: var(--muted); text-decoration: none; transition: color 0.2s; }
+  footer a:hover { color: var(--accent); }
+  .footer-site {
+    display: inline-block; margin-bottom: 0.9rem;
+    font-size: 0.95rem; font-weight: 700; font-family: var(--font-display);
+    letter-spacing: -0.01em;
+    color: var(--accent) !important;
+    border-bottom: 1px solid rgba(0,229,255,0.3);
+    padding-bottom: 0.2rem;
+  }
+  .footer-site:hover { border-bottom-color: var(--accent); }
+
+  /* ---------- BACK TO TOP ---------- */
+  .to-top {
+    position: fixed; bottom: 1.75rem; right: 1.75rem;
+    width: 44px; height: 44px;
+    background: rgba(17,17,26,0.9);
+    border: 1px solid var(--border); border-radius: 50%;
+    color: var(--accent);
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; z-index: 90;
+    backdrop-filter: blur(10px);
+    opacity: 0; visibility: hidden; transform: translateY(12px);
+    transition: opacity 0.25s, transform 0.25s, visibility 0.25s, border-color 0.2s;
+  }
+  .to-top.show { opacity: 1; visibility: visible; transform: translateY(0); }
+  .to-top:hover { border-color: rgba(0,229,255,0.5); }
+  .to-top svg { width: 17px; height: 17px; fill: currentColor; }
+
+  /* ---------- SCROLL REVEAL ---------- */
+  /* Only hide content once JS confirms it can reveal it again.
+     Without the .js-enabled gate, a JS failure left the page blank. */
+  .js-enabled .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .js-enabled .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 1080px) {
+    nav { padding: 1.1rem 2rem; }
+    .nav-links { gap: 1.35rem; }
+    .cred-layout { grid-template-columns: 1fr; gap: 2.5rem; }
+  }
+
+  @media (max-width: 900px) {
+    .nav-toggle { display: flex; }
+    .nav-cta { display: none; }
+    /* Mobile drawer — replaces the old `display:none` dead end */
+    .nav-links {
+      position: fixed;
+      top: var(--nav-h); left: 0; right: 0;
+      flex-direction: column; align-items: stretch;
+      gap: 0;
+      background: rgba(10,10,15,0.98);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.5rem 0 1rem;
+      max-height: calc(100vh - var(--nav-h));
+      overflow-y: auto;
+      transform: translateY(-120%);
+      transition: transform 0.32s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+    .nav-links.open { transform: translateY(0); }
+    .nav-links a {
+      font-size: 0.85rem; padding: 1rem 2rem;
+      border-bottom: 1px solid rgba(30,30,46,0.6);
+    }
+    .nav-links a::after { display: none; }
+    .nav-links a.active { background: rgba(0,229,255,0.06); border-left: 2px solid var(--accent); }
+    .nav-mobile-extra {
+      display: flex; gap: 0.6rem; padding: 1.15rem 2rem 0.35rem;
+    }
+  }
+  .nav-mobile-extra { display: none; }
+
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.25rem; }
+    .hero, .container { padding-left: 1.25rem; padding-right: 1.25rem; }
+    .container { padding-top: 4rem; padding-bottom: 4rem; }
+    .divider { margin: 0 1.25rem; }
+    .hero { padding-top: calc(var(--nav-h) + 2.5rem); }
+    .hero-stats { gap: 1.5rem 2.25rem; margin-top: 3rem; }
+    .stat-num { font-size: 1.85rem; }
+    .contact-section { padding: 2.5rem 1.25rem; }
+    .ai-section { padding: 2rem 1.35rem; }
+    .exp-item { padding: 1.75rem 1.35rem; }
+    .proj-card { padding: 1.5rem 1.3rem; }
+    .skill-card { padding: 1.6rem 1.35rem; }
+    .to-top { bottom: 1.1rem; right: 1.1rem; }
+    .hero-actions .btn-primary, .hero-actions .btn-outline { flex: 1 1 auto; justify-content: center; }
+  }
+
+  @media (max-width: 420px) {
+    .hero h1 { font-size: 2.3rem; }
+    .proj-top { flex-direction: column; align-items: flex-start; }
+  }
+
+  /* Respect users who ask for less motion */
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+    .js-enabled .reveal { opacity: 1 !important; transform: none !important; }
+    .cursor, .cursor-ring { display: none !important; }
+  }
+
+  /* Printable / PDF-friendly */
+  @media print {
+    body { background: #fff; color: #000; }
+    body::before, .orb, nav, .to-top, .cursor, .cursor-ring { display: none !important; }
+    .js-enabled .reveal { opacity: 1 !important; transform: none !important; }
+    .container { padding: 1.5rem 0; }
+    a { color: #000; }
+  }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="orb orb1" aria-hidden="true"></div>
+<div class="orb orb2" aria-hidden="true"></div>
+
+<!-- ================= NAV ================= -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo" aria-label="Syed Hammad Ali — back to top">
+    <span class="logo-mark">SHA/</span>
+    <span class="logo-domain">syedhammadali.netlify.app</span>
+  </a>
+
+  <div class="nav-links" id="navLinks">
+    <a href="#skills">Skills</a>
+    <a href="#ai">AI Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#credentials">Credentials</a>
+    <a href="#contact">Contact</a>
+    <!-- Social links surfaced inside the mobile drawer too -->
+    <div class="nav-mobile-extra">
+      <a href="https://www.linkedin.com/in/syed-hammad-ali-8ab074151" target="_blank" rel="noopener noreferrer" class="nav-icon-btn" aria-label="LinkedIn profile" style="display:inline-flex;">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .92.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+      </a>
+      <a href="https://github.com/hammu1" target="_blank" rel="noopener noreferrer" class="nav-icon-btn" aria-label="GitHub profile" style="display:inline-flex;">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+      </a>
+      <a href="mailto:hammadali633@gmail.com" class="nav-icon-btn" aria-label="Send an email" style="display:inline-flex;">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2m0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="nav-cta">
+    <a href="https://www.linkedin.com/in/syed-hammad-ali-8ab074151" target="_blank" rel="noopener noreferrer" class="nav-icon-btn" aria-label="LinkedIn profile">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .92.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+    </a>
+    <a href="https://github.com/hammu1" target="_blank" rel="noopener noreferrer" class="nav-icon-btn" aria-label="GitHub profile">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+    </a>
+  </div>
+
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<div class="hero" id="home">
+  <div class="hero-inner">
+    <p class="hero-badge">Available for opportunities</p>
+    <h1>Syed <span class="line2">Hammad Ali</span></h1>
+    <p class="hero-role">AI QA Automation Engineer · Karachi, Pakistan</p>
+    <p class="hero-sub">
+      5+ years in software quality assurance — now building AI-driven QA systems:
+      autonomous test agents, MCP-powered Playwright automation, LLM output benchmarking
+      and enterprise performance engineering.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn-primary">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8l-2-2z"/></svg>
+        View My Work
+      </a>
+      <a href="mailto:hammadali633@gmail.com" class="btn-outline">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2m0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        Get in Touch
+      </a>
+      <a href="https://www.linkedin.com/in/syed-hammad-ali-8ab074151" target="_blank" rel="noopener noreferrer" class="btn-outline">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .92.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        LinkedIn
+      </a>
+    </div>
+    <a href="https://syedhammadali.netlify.app/" class="hero-site" aria-label="This portfolio: syedhammadali.netlify.app">
+      <span class="hero-site-dot" aria-hidden="true"></span>
+      <span class="hero-site-label">Live Portfolio</span>
+      <span class="hero-site-url">syedhammadali.netlify.app</span>
+    </a>
+
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num" data-count="5" data-suffix="+">5+</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div>
+        <div class="stat-num" data-count="7" data-suffix="+">7+</div>
+        <div class="stat-label">Projects Delivered</div>
+      </div>
+      <div>
+        <div class="stat-num" data-count="3" data-suffix="">3</div>
+        <div class="stat-label">Companies</div>
+      </div>
+      <div>
+        <div class="stat-num" data-count="5" data-suffix="">5</div>
+        <div class="stat-label">Certifications</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" aria-labelledby="skills-title">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">// 01 — Capabilities</p>
+      <h2 class="section-title" id="skills-title">Technical Skills</h2>
+      <p class="section-intro">
+        A full-stack QA toolkit spanning manual test design, automation frameworks,
+        API and database validation, performance engineering — and the AI layer on top of it all.
+      </p>
+    </div>
+    <div class="skills-grid reveal">
+      <div class="skill-card">
+        <div class="skill-card-icon" aria-hidden="true">🤖</div>
+        <h3>AI &amp; Automation</h3>
+        <div class="skill-tags">
+          <span class="tag accent">Claude API</span>
+          <span class="tag accent">MCP Servers</span>
+          <span class="tag accent">Agentic Workflows</span>
+          <span class="tag accent">LangSmith</span>
+          <span class="tag accent">Prompt Engineering</span>
+          <span class="tag accent">Augment</span>
+          <span class="tag">Playwright (Python)</span>
+          <span class="tag">GitHub Copilot</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-icon" aria-hidden="true">🧪</div>
+        <h3>Testing Disciplines</h3>
+        <div class="skill-tags">
+          <span class="tag">Manual Testing</span>
+          <span class="tag">Automation Testing</span>
+          <span class="tag">Functional Testing</span>
+          <span class="tag">API Testing</span>
+          <span class="tag">Performance Testing</span>
+          <span class="tag">Regression Testing</span>
+          <span class="tag">Exploratory Testing</span>
+          <span class="tag">Mobile Testing</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-icon" aria-hidden="true">🛠️</div>
+        <h3>Tools &amp; Platforms</h3>
+        <div class="skill-tags">
+          <span class="tag">Jira</span>
+          <span class="tag">Azure DevOps</span>
+          <span class="tag">TestRail</span>
+          <span class="tag">Postman</span>
+          <span class="tag">Apache JMeter</span>
+          <span class="tag">Mixpanel</span>
+          <span class="tag">Appium</span>
+          <span class="tag">TestNG</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-icon" aria-hidden="true">💾</div>
+        <h3>Data, Design &amp; VCS</h3>
+        <div class="skill-tags">
+          <span class="tag green">SQL Server</span>
+          <span class="tag green">MySQL</span>
+          <span class="tag green">DB Validation</span>
+          <span class="tag">Figma</span>
+          <span class="tag">Zeplin</span>
+          <span class="tag">Pixel Perfect QA</span>
+          <span class="tag">Git / Bitbucket</span>
+          <span class="tag">SDLC / STLC</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ================= AI WORK ================= -->
+<section id="ai" aria-labelledby="ai-title">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">// 02 — Specialization</p>
+      <h2 class="section-title" id="ai-title">AI-Driven QA</h2>
+    </div>
+    <div class="ai-section reveal">
+      <p class="ai-lead">
+        Working at the intersection of AI and quality assurance — building autonomous agents
+        that explore, test, benchmark and validate software without human bottlenecks,
+        so QA scales with the product instead of throttling it.
+      </p>
+      <div class="ai-grid">
+        <div class="ai-item">
+          <div class="ai-item-icon" aria-hidden="true">⚡</div>
+          <h4>Autonomous QA Agents</h4>
+          <p>End-to-end AI QA agents built on the Claude API with custom agentic skills that plan, execute and report complex test procedures on their own.</p>
+          <p class="ai-stack">Claude API · Agentic Skills · Python</p>
+        </div>
+        <div class="ai-item">
+          <div class="ai-item-icon" aria-hidden="true">🔗</div>
+          <h4>MCP Server Integration</h4>
+          <p>Playwright wired to MCP servers so an agent can drive a real browser — removing repetitive manual regression passes and cutting execution time sharply.</p>
+          <p class="ai-stack">MCP · Playwright · Augment</p>
+        </div>
+        <div class="ai-item">
+          <div class="ai-item-icon" aria-hidden="true">📊</div>
+          <h4>LLM Quality Benchmarking</h4>
+          <p>Evaluated RAG-based prompt quality with LangSmith, establishing repeatable baselines to measure, compare and improve LLM output accuracy release over release.</p>
+          <p class="ai-stack">LangSmith · RAG · Evals</p>
+        </div>
+        <div class="ai-item">
+          <div class="ai-item-icon" aria-hidden="true">🚀</div>
+          <h4>Performance Automation</h4>
+          <p>Agent-generated performance benchmarking suites in Apache JMeter, profiling enterprise-scale products under realistic concurrent load.</p>
+          <p class="ai-stack">JMeter · Load Profiling</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" aria-labelledby="exp-title">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">// 03 — Career</p>
+      <h2 class="section-title" id="exp-title">Experience</h2>
+      <p class="section-intro">
+        5+ years across product companies and services houses — growing from manual test
+        execution into AI-assisted automation architecture.
+      </p>
+    </div>
+    <div class="exp-list">
+
+      <article class="exp-item reveal">
+        <div class="exp-header">
+          <div>
+            <h3 class="exp-title">AI QA Automation Engineer</h3>
+            <p class="exp-company">Disrupt.com (formerly Gaditek)</p>
+          </div>
+          <div class="exp-meta">
+            <span class="current-badge">● CURRENT</span>
+            <span class="exp-date">09/2023 – Present</span>
+          </div>
+        </div>
+        <ul class="exp-bullets">
+          <li>Built an autonomous AI QA agent for <strong>Wellows</strong> on the Claude API with custom agentic skills and workflows, automating complex test procedures end-to-end.</li>
+          <li>Eliminated repetitive manual QA for <strong>Vettio</strong> by scripting automated browser workflows through Augment and MCP servers with Playwright.</li>
+          <li>Extended AI-driven QA coverage to <strong>PureVPN</strong> with agentic test workflows plus JMeter performance benchmarking scripts.</li>
+          <li>Delivered full functional and regression coverage for the <strong>Savyour</strong> web platform, automating E2E suites in Playwright (Python).</li>
+          <li>Evaluated RAG-based prompt quality using LangSmith, establishing benchmarking baselines for LLM output accuracy.</li>
+          <li>Designed and executed test cases for Android and iOS mobile applications across release cycles.</li>
+          <li>Ran API testing via Postman and verified event/analytics data integrity through Mixpanel.</li>
+          <li>Tracked bugs and performance regressions in Azure DevOps; managed automation code in Git with Bitbucket.</li>
+        </ul>
+        <div class="exp-stack">
+          <span class="tag accent">Claude API</span>
+          <span class="tag accent">MCP</span>
+          <span class="tag accent">LangSmith</span>
+          <span class="tag">Playwright</span>
+          <span class="tag">JMeter</span>
+          <span class="tag">Postman</span>
+          <span class="tag">Mixpanel</span>
+          <span class="tag">Azure DevOps</span>
+        </div>
+      </article>
+
+      <article class="exp-item reveal">
+        <div class="exp-header">
+          <div>
+            <h3 class="exp-title">Associate SQA Engineer</h3>
+            <p class="exp-company">Shispare Pvt. Ltd.</p>
+          </div>
+          <div class="exp-meta">
+            <span class="exp-date">03/2023 – 08/2023</span>
+          </div>
+        </div>
+        <ul class="exp-bullets">
+          <li>Conducted detailed manual testing and authored structured, reproducible bug reports for sprint-based delivery cycles.</li>
+          <li>Collaborated with developers, designers and product teams on sprint planning and QA alignment.</li>
+          <li>Identified software performance bottlenecks through analysis and optimization passes.</li>
+          <li>Executed thorough end-to-end manual test flows across warehouse management project components.</li>
+        </ul>
+        <div class="exp-stack">
+          <span class="tag">Manual Testing</span>
+          <span class="tag">Bug Reporting</span>
+          <span class="tag">Sprint QA</span>
+          <span class="tag">E2E Flows</span>
+        </div>
+      </article>
+
+      <article class="exp-item reveal">
+        <div class="exp-header">
+          <div>
+            <h3 class="exp-title">Junior SQA Engineer</h3>
+            <p class="exp-company">Kalsoft — Karachi</p>
+          </div>
+          <div class="exp-meta">
+            <span class="exp-date">02/2022 – 03/2023</span>
+          </div>
+        </div>
+        <ul class="exp-bullets">
+          <li>Created and maintained structured test case suites in TestRail for the <strong>Jazz People App</strong> and <strong>Jazz Business Assurance App</strong>.</li>
+          <li>Performed web application testing and database validation to guarantee data integrity.</li>
+          <li>Reported bugs and coordinated resolution with development teams via Jira.</li>
+          <li>Engaged directly with client feedback to reproduce customer-facing issues and escalate blockers.</li>
+          <li>Executed exploratory testing on early-stage software, catching critical usability issues pre-beta.</li>
+        </ul>
+        <div class="exp-stack">
+          <span class="tag">TestRail</span>
+          <span class="tag">Jira</span>
+          <span class="tag green">SQL</span>
+          <span class="tag">Exploratory QA</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" aria-labelledby="proj-title">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">// 04 — Selected Work</p>
+      <h2 class="section-title" id="proj-title">QA Projects</h2>
+      <p class="section-intro">
+        Production QA systems I designed, automated and shipped — from autonomous AI agents
+        to enterprise load benchmarking and mobile test suites.
+      </p>
+    </div>
+
+    <div class="proj-grid">
+
+      <article class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-icon" aria-hidden="true">🤖</div>
+          <span class="proj-org">Disrupt.com</span>
+        </div>
+        <h3>Wellows — Autonomous AI QA Agent</h3>
+        <p>An end-to-end QA agent built on the Claude API with custom agentic skills. It plans test runs, drives the application, judges results and writes its own reports — no human step in the loop.</p>
+        <p class="proj-outcome">Fully automated complex, multi-step test procedures that previously required manual execution every cycle.</p>
+        <div class="proj-stack">
+          <span class="tag accent">Claude API</span>
+          <span class="tag accent">Agentic Skills</span>
+          <span class="tag">Python</span>
+        </div>
+      </article>
+
+      <article class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-icon" aria-hidden="true">🔗</div>
+          <span class="proj-org">Disrupt.com</span>
+        </div>
+        <h3>Vettio — MCP-Driven Test Automation</h3>
+        <p>Connected Playwright to MCP servers through Augment so an AI agent could operate a real browser directly, converting brittle manual regression checklists into self-driving automated workflows.</p>
+        <p class="proj-outcome">Removed repetitive manual QA passes and significantly reduced regression execution time.</p>
+        <div class="proj-stack">
+          <span class="tag accent">MCP Servers</span>
+          <span class="tag accent">Augment</span>
+          <span class="tag">Playwright</span>
+        </div>
+      </article>
+
+      <article class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-icon" aria-hidden="true">🚀</div>
+          <span class="proj-org">Disrupt.com</span>
+        </div>
+        <h3>PureVPN — Agentic Performance Benchmarking</h3>
+        <p>Performance and load benchmarking suites for an enterprise-scale VPN product, with agentic workflows generating and tuning the JMeter test plans behind them.</p>
+        <p class="proj-outcome">Established repeatable load baselines to surface performance regressions before release.</p>
+        <div class="proj-stack">
+          <span class="tag">Apache JMeter</span>
+          <span class="tag accent">Agentic Workflows</span>
+          <span class="tag">Load Testing</span>
+        </div>
+      </article>
+
+      <article class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-icon" aria-hidden="true">🧪</div>
+          <span class="proj-org">Disrupt.com</span>
+        </div>
+        <h3>Savyour — E2E Regression Suite</h3>
+        <p>Automated the full functional and regression footprint of the Savyour web platform with Playwright (Python), covering critical user journeys end-to-end.</p>
+        <p class="proj-outcome">Delivered complete regression coverage, freeing the team from manual re-testing each release.</p>
+        <div class="proj-stack">
+          <span class="tag">Playwright (Python)</span>
+          <span class="tag">Regression</span>
+          <span class="tag">E2E</span>
+        </div>
+      </article>
+
+      <article class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-icon" aria-hidden="true">📊</div>
+          <span class="proj-org">Disrupt.com</span>
+        </div>
+        <h3>LLM Prompt Quality Benchmarking</h3>
+        <p>Built an evaluation harness in LangSmith to score RAG-based prompt quality, turning "the answer feels wrong" into measurable, comparable accuracy metrics across versions.</p>
+        <p class="proj-outcome">Created benchmarking baselines that made LLM output accuracy trackable release over release.</p>
+        <div class="proj-stack">
+          <span class="tag accent">LangSmith</span>
+          <span class="tag accent">RAG Evals</span>
+          <span class="tag">Prompt QA</span>
+        </div>
+      </article>
+
+      <article class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-icon" aria-hidden="true">📱</div>
+          <span class="proj-org">Disrupt.com</span>
+        </div>
+        <h3>Mobile QA — Android &amp; iOS Releases</h3>
+        <p>Designed and executed comprehensive test case suites for native Android and iOS applications, pairing functional coverage with Mixpanel event verification and Postman API validation.</p>
+        <p class="proj-outcome">Verified both UI behaviour and the analytics/event data integrity behind it each release.</p>
+        <div class="proj-stack">
+          <span class="tag">Android</span>
+          <span class="tag">iOS</span>
+          <span class="tag">Postman</span>
+          <span class="tag">Mixpanel</span>
+        </div>
+      </article>
+
+      <article class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-icon" aria-hidden="true">📡</div>
+          <span class="proj-org">Kalsoft</span>
+        </div>
+        <h3>Jazz People &amp; Business Assurance Apps</h3>
+        <p>Owned structured test case design in TestRail for two telecom applications, combined with web application testing and direct SQL database validation.</p>
+        <p class="proj-outcome">Maintained data integrity across releases and reproduced customer-facing issues straight from client feedback.</p>
+        <div class="proj-stack">
+          <span class="tag">TestRail</span>
+          <span class="tag green">SQL Validation</span>
+          <span class="tag">Jira</span>
+        </div>
+      </article>
+
+      <article class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-icon" aria-hidden="true">📦</div>
+          <span class="proj-org">Shispare</span>
+        </div>
+        <h3>Warehouse Management Platform QA</h3>
+        <p>Ran thorough end-to-end manual testing across warehouse management components, with structured bug reporting and performance bottleneck analysis feeding the optimization backlog.</p>
+        <p class="proj-outcome">Surfaced performance bottlenecks and stabilized complex multi-step warehouse flows.</p>
+        <div class="proj-stack">
+          <span class="tag">E2E Manual QA</span>
+          <span class="tag">Bug Reporting</span>
+          <span class="tag">Perf Analysis</span>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="proj-note">
+      <strong>A note on code samples:</strong> these projects were delivered under employer and client
+      confidentiality, so the source code isn't public. Happy to walk through architecture, test strategy
+      and framework design in detail on a call — or share my own open QA framework work on
+      <a href="https://github.com/hammu1" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:none;">GitHub</a>.
+    </p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ================= CREDENTIALS ================= -->
+<section id="credentials" aria-labelledby="cred-title">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">// 05 — Credentials</p>
+      <h2 class="section-title" id="cred-title">Certifications &amp; Education</h2>
+    </div>
+
+    <div class="cred-layout">
+      <div class="reveal">
+        <p class="cred-heading">Certifications</p>
+        <div class="cert-grid">
+          <div class="cert-card">
+            <div class="cert-card-icon" aria-hidden="true">🎓</div>
+            <p>Foundations of Prompt Engineering</p>
+          </div>
+          <div class="cert-card">
+            <div class="cert-card-icon" aria-hidden="true">🎓</div>
+            <p>Introduction to API Testing with Postman</p>
+          </div>
+          <div class="cert-card">
+            <div class="cert-card-icon" aria-hidden="true">🎓</div>
+            <p>API Testing and Basic Overview of JMeter</p>
+          </div>
+          <div class="cert-card">
+            <div class="cert-card-icon" aria-hidden="true">🎓</div>
+            <p>Introduction to GitHub &amp; Copilot</p>
+          </div>
+          <div class="cert-card">
+            <div class="cert-card-icon" aria-hidden="true">🎓</div>
+            <p>QA Fundamentals</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <p class="cred-heading">Education</p>
+        <div class="edu-card">
+          <p class="edu-degree">Bachelor's Degree in Computer Science</p>
+          <p class="edu-school">PAF-KIET University</p>
+          <p class="edu-year">Graduated</p>
+        </div>
+        <div class="edu-card">
+          <p class="edu-degree">Intermediate — Pre-Engineering</p>
+          <p class="edu-school">Government Dehli College</p>
+          <p class="edu-year">2012 – 2014</p>
+        </div>
+        <div class="edu-card">
+          <p class="edu-degree">Matriculation — Science</p>
+          <p class="edu-school">Federal Secondary School</p>
+          <p class="edu-year">2012</p>
+        </div>
+
+        <p class="cred-heading" style="margin-top:2rem;">Languages</p>
+        <div class="lang-list">
+          <div class="lang-row"><span>English</span><span>Professional</span></div>
+          <div class="lang-row"><span>Urdu</span><span>Native</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <div class="contact-section reveal">
+      <p class="section-label">// 06 — Let's Connect</p>
+      <h2 class="section-title" id="contact-title" style="font-size: clamp(1.7rem, 4vw, 2.8rem);">Open to New Opportunities</h2>
+      <a href="mailto:hammadali633@gmail.com" class="contact-email">hammadali633@gmail.com</a>
+      <p class="contact-detail">
+        📍 Karachi, Pakistan &nbsp;·&nbsp; 📞 +92 343 2169344
+      </p>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/syed-hammad-ali-8ab074151" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .92.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/hammu1" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+          GitHub
+        </a>
+        <a href="mailto:hammadali633@gmail.com" class="contact-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2m0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          Email
+        </a>
+        <a href="tel:+923432169344" class="contact-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          Call
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <a href="https://syedhammadali.netlify.app/" class="footer-site">syedhammadali.netlify.app</a>
+  <p>© <span id="year">2026</span> Syed Hammad Ali — AI QA Automation Engineer · Karachi, Pakistan</p>
+  <p style="margin-top:0.5rem;">
+    <a href="mailto:hammadali633@gmail.com">Email</a> ·
+    <a href="https://www.linkedin.com/in/syed-hammad-ali-8ab074151" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+    <a href="https://github.com/hammu1" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-8 8h5v8h6v-8h5z"/></svg>
+</button>
+
+<script>
+(function () {
+  'use strict';
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Gate the reveal animation on JS being alive, so a script failure
+  // can never leave the page permanently blank.
+  document.documentElement.classList.add('js-enabled');
+  document.body.classList.add('js-enabled');
+
+  /* ---------- Footer year ---------- */
+  var yearEl = document.getElementById('year');
+  if (yearEl) { yearEl.textContent = new Date().getFullYear(); }
+
+  /* ---------- Custom cursor (fine pointers only) ---------- */
+  var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (finePointer && !reduceMotion) {
+    var cursor = document.getElementById('cursor');
+    var ring = document.getElementById('cursorRing');
+    if (cursor && ring) {
+      document.body.classList.add('custom-cursor');
+      var mx = -100, my = -100, rx = -100, ry = -100, seen = false;
+
+      document.addEventListener('mousemove', function (e) {
+        mx = e.clientX; my = e.clientY;
+        if (!seen) { rx = mx; ry = my; seen = true; }
+      }, { passive: true });
+
+      // Hide the ring when the pointer leaves the window
+      document.addEventListener('mouseleave', function () { ring.style.opacity = '0'; cursor.style.opacity = '0'; });
+      document.addEventListener('mouseenter', function () { ring.style.opacity = '1'; cursor.style.opacity = '1'; });
+
+      (function animate() {
+        cursor.style.transform = 'translate(' + (mx - 5) + 'px,' + (my - 5) + 'px)';
+        rx += (mx - rx) * 0.14; ry += (my - ry) * 0.14;
+        ring.style.transform = 'translate(' + (rx - 18) + 'px,' + (ry - 18) + 'px)';
+        requestAnimationFrame(animate);
+      })();
+
+      // Grow the cursor over anything interactive
+      document.querySelectorAll('a, button').forEach(function (el) {
+        el.addEventListener('mouseenter', function () {
+          cursor.style.width = '20px'; cursor.style.height = '20px';
+          cursor.style.marginLeft = '-5px'; cursor.style.marginTop = '-5px';
+          ring.style.width = '52px'; ring.style.height = '52px';
+          ring.style.marginLeft = '-8px'; ring.style.marginTop = '-8px';
+        });
+        el.addEventListener('mouseleave', function () {
+          cursor.style.width = ''; cursor.style.height = '';
+          cursor.style.marginLeft = ''; cursor.style.marginTop = '';
+          ring.style.width = ''; ring.style.height = '';
+          ring.style.marginLeft = ''; ring.style.marginTop = '';
+        });
+      });
+    }
+  }
+
+  /* ---------- Mobile navigation drawer ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+
+  function closeMenu() {
+    if (!navLinks || !navToggle) { return; }
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }
+  function openMenu() {
+    if (!navLinks || !navToggle) { return; }
+    navLinks.classList.add('open');
+    navToggle.setAttribute('aria-expanded', 'true');
+  }
+
+  if (navToggle && navLinks) {
+    navToggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (navLinks.classList.contains('open')) { closeMenu(); } else { openMenu(); }
+    });
+
+    // Close after picking a destination
+    navLinks.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', closeMenu);
+    });
+
+    // Escape closes and returns focus to the toggle
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && navLinks.classList.contains('open')) {
+        closeMenu();
+        navToggle.focus();
+      }
+    });
+
+    // Click outside closes
+    document.addEventListener('click', function (e) {
+      if (navLinks.classList.contains('open') &&
+          !navLinks.contains(e.target) &&
+          !navToggle.contains(e.target)) {
+        closeMenu();
+      }
+    });
+
+    // Resizing to desktop must not leave a stuck drawer
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 900) { closeMenu(); }
+    });
+  }
+
+  /* ---------- Scroll reveal ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(function (el) { observer.observe(el); });
+  } else {
+    // No IntersectionObserver (or reduced motion): show everything immediately
+    reveals.forEach(function (el) { el.classList.add('visible'); });
+  }
+
+  /* ---------- Animated stat counters ---------- */
+  var stats = document.querySelectorAll('.stat-num[data-count]');
+  function runCounter(el) {
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    var suffix = el.getAttribute('data-suffix') || '';
+    if (isNaN(target)) { return; }
+    if (reduceMotion) { el.textContent = target + suffix; return; }
+    var start = null, dur = 900;
+    function step(ts) {
+      if (start === null) { start = ts; }
+      var p = Math.min((ts - start) / dur, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + suffix;
+      if (p < 1) { requestAnimationFrame(step); }
+    }
+    requestAnimationFrame(step);
+  }
+  if ('IntersectionObserver' in window) {
+    var statObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { runCounter(entry.target); statObs.unobserve(entry.target); }
+      });
+    }, { threshold: 0.5 });
+    stats.forEach(function (el) { statObs.observe(el); });
+  }
+
+  /* ---------- Scroll spy + navbar shadow + back-to-top ---------- */
+  var navbar = document.getElementById('navbar');
+  var toTop = document.getElementById('toTop');
+  var spyLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+  var sections = spyLinks.map(function (link) {
+    return document.querySelector(link.getAttribute('href'));
+  });
+
+  function onScroll() {
+    var y = window.scrollY || window.pageYOffset;
+
+    if (navbar) { navbar.classList.toggle('scrolled', y > 20); }
+    if (toTop) { toTop.classList.toggle('show', y > 600); }
+
+    // Which section is currently under the navbar?
+    var navH = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-h'), 10) || 68;
+    var probe = y + navH + 40;
+    var activeIndex = -1;
+
+    for (var i = 0; i < sections.length; i++) {
+      var sec = sections[i];
+      if (!sec) { continue; }
+      if (sec.offsetTop <= probe) { activeIndex = i; }
+    }
+
+    // At the very bottom, force the last section active so Contact can light up
+    if (window.innerHeight + y >= document.body.offsetHeight - 4) {
+      activeIndex = sections.length - 1;
+    }
+
+    spyLinks.forEach(function (link, i) {
+      link.classList.toggle('active', i === activeIndex);
+    });
+  }
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      window.requestAnimationFrame(function () { onScroll(); ticking = false; });
+      ticking = true;
+    }
+  }, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  if (toTop) {
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+  }
+})();
+</script>
+</body>
+</html>

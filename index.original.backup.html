@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=a9a92c2d-ad11-4a4f-9627-6827f4f0f582
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syed Hammad Ali — SQA Automation Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #0a0a0f;
+    --surface: #11111a;
+    --border: #1e1e2e;
+    --accent: #00e5ff;
+    --accent2: #7c3aed;
+    --accent3: #10b981;
+    --text: #e2e8f0;
+    --muted: #64748b;
+    --font-display: 'Syne', sans-serif;
+    --font-mono: 'DM Mono', monospace;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-display);
+    overflow-x: hidden;
+    cursor: none;
+  }
+
+  /* Custom cursor */
+  .cursor {
+    width: 10px; height: 10px;
+    background: var(--accent);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    transition: transform 0.1s ease;
+    mix-blend-mode: screen;
+  }
+  .cursor-ring {
+    width: 36px; height: 36px;
+    border: 1px solid rgba(0,229,255,0.4);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9998;
+    transition: all 0.15s ease;
+  }
+
+  /* Grid background */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(0,229,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,229,255,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* Glow orbs */
+  .orb {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(120px);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .orb1 { width: 500px; height: 500px; background: rgba(0,229,255,0.07); top: -100px; left: -100px; }
+  .orb2 { width: 400px; height: 400px; background: rgba(124,58,237,0.07); bottom: 0; right: 0; }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.25rem 3rem;
+    background: rgba(10,10,15,0.8);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+    z-index: 100;
+  }
+  .nav-logo {
+    font-size: 1.1rem; font-weight: 800; letter-spacing: -0.03em;
+    color: var(--accent);
+  }
+  .nav-links { display: flex; gap: 2.5rem; }
+  .nav-links a {
+    font-family: var(--font-mono); font-size: 0.75rem;
+    color: var(--muted); text-decoration: none;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--accent); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: flex; align-items: center;
+    padding: 8rem 3rem 4rem;
+    position: relative; z-index: 1;
+    max-width: 1200px; margin: 0 auto;
+  }
+  .hero-inner { max-width: 760px; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    font-family: var(--font-mono); font-size: 0.7rem;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--accent); border: 1px solid rgba(0,229,255,0.3);
+    padding: 0.4rem 1rem; border-radius: 100px;
+    margin-bottom: 2rem;
+    animation: fadeUp 0.6s ease both;
+  }
+  .hero-badge::before {
+    content: ''; width: 6px; height: 6px;
+    background: var(--accent); border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%,100% { opacity: 1; } 50% { opacity: 0.3; }
+  }
+  .hero h1 {
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    font-weight: 800; line-height: 0.95;
+    letter-spacing: -0.04em;
+    animation: fadeUp 0.6s 0.1s ease both;
+  }
+  .hero h1 span { color: var(--accent); display: block; }
+  .hero-sub {
+    font-family: var(--font-mono); font-size: 0.9rem;
+    color: var(--muted); margin-top: 1.5rem; line-height: 1.7;
+    max-width: 520px;
+    animation: fadeUp 0.6s 0.2s ease both;
+  }
+  .hero-actions {
+    display: flex; gap: 1rem; margin-top: 2.5rem; flex-wrap: wrap;
+    animation: fadeUp 0.6s 0.3s ease both;
+  }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: var(--accent); color: #000;
+    font-family: var(--font-display); font-weight: 700; font-size: 0.85rem;
+    padding: 0.85rem 2rem; border-radius: 6px;
+    text-decoration: none; letter-spacing: 0.02em;
+    transition: all 0.2s; border: none; cursor: none;
+  }
+  .btn-primary:hover { background: #fff; transform: translateY(-2px); }
+  .btn-outline {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    border: 1px solid var(--border); color: var(--text);
+    font-family: var(--font-display); font-weight: 600; font-size: 0.85rem;
+    padding: 0.85rem 2rem; border-radius: 6px;
+    text-decoration: none; transition: all 0.2s; cursor: none;
+  }
+  .btn-outline:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+
+  .hero-stats {
+    display: flex; gap: 3rem; margin-top: 4rem;
+    animation: fadeUp 0.6s 0.4s ease both;
+  }
+  .stat-num {
+    font-size: 2.2rem; font-weight: 800; color: var(--accent);
+    letter-spacing: -0.04em; line-height: 1;
+  }
+  .stat-label {
+    font-family: var(--font-mono); font-size: 0.65rem;
+    color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em;
+    margin-top: 0.3rem;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* SECTIONS */
+  section { position: relative; z-index: 1; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 6rem 3rem; }
+  .section-label {
+    font-family: var(--font-mono); font-size: 0.7rem;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 0.75rem;
+  }
+  .section-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800; letter-spacing: -0.03em;
+    line-height: 1;
+  }
+  .divider {
+    height: 1px; background: var(--border);
+    margin: 0 3rem;
+  }
+
+  /* SKILLS */
+  .skills-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1px; background: var(--border);
+    border: 1px solid var(--border); border-radius: 12px;
+    overflow: hidden; margin-top: 3rem;
+  }
+  .skill-card {
+    background: var(--surface); padding: 2rem;
+    transition: background 0.2s;
+  }
+  .skill-card:hover { background: #161625; }
+  .skill-card-icon {
+    width: 36px; height: 36px;
+    background: rgba(0,229,255,0.1); border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem; margin-bottom: 1rem;
+  }
+  .skill-card h3 {
+    font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--muted); margin-bottom: 0.75rem;
+  }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .tag {
+    font-family: var(--font-mono); font-size: 0.68rem;
+    background: rgba(0,229,255,0.06); border: 1px solid rgba(0,229,255,0.15);
+    color: var(--text); padding: 0.25rem 0.6rem; border-radius: 4px;
+    transition: all 0.2s;
+  }
+  .tag:hover { background: rgba(0,229,255,0.15); color: var(--accent); }
+  .tag.accent { background: rgba(124,58,237,0.1); border-color: rgba(124,58,237,0.3); }
+  .tag.green { background: rgba(16,185,129,0.1); border-color: rgba(16,185,129,0.3); }
+
+  /* EXPERIENCE */
+  .exp-list { margin-top: 3rem; display: flex; flex-direction: column; gap: 1px; }
+  .exp-item {
+    background: var(--surface);
+    border: 1px solid var(--border); border-radius: 12px;
+    padding: 2.5rem; position: relative; overflow: hidden;
+    transition: border-color 0.2s;
+    margin-bottom: 1rem;
+  }
+  .exp-item::before {
+    content: '';
+    position: absolute; left: 0; top: 0; bottom: 0;
+    width: 3px; background: var(--accent);
+    opacity: 0; transition: opacity 0.2s;
+  }
+  .exp-item:hover { border-color: rgba(0,229,255,0.3); }
+  .exp-item:hover::before { opacity: 1; }
+  .exp-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+  .exp-title { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.02em; }
+  .exp-company { color: var(--accent); font-size: 0.9rem; font-weight: 600; margin-top: 0.2rem; }
+  .exp-date {
+    font-family: var(--font-mono); font-size: 0.7rem;
+    color: var(--muted); letter-spacing: 0.1em;
+    background: var(--border); padding: 0.3rem 0.8rem; border-radius: 100px;
+    white-space: nowrap;
+  }
+  .current-badge {
+    font-family: var(--font-mono); font-size: 0.65rem;
+    background: rgba(0,229,255,0.1); border: 1px solid rgba(0,229,255,0.3);
+    color: var(--accent); padding: 0.25rem 0.7rem; border-radius: 100px;
+    letter-spacing: 0.1em;
+  }
+  .exp-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+  .exp-bullets li {
+    font-family: var(--font-mono); font-size: 0.8rem;
+    color: var(--muted); line-height: 1.6;
+    padding-left: 1.2rem; position: relative;
+  }
+  .exp-bullets li::before {
+    content: '→'; position: absolute; left: 0;
+    color: var(--accent); font-size: 0.7rem;
+  }
+
+  /* AI HIGHLIGHT */
+  .ai-section {
+    background: var(--surface);
+    border: 1px solid var(--border); border-radius: 16px;
+    padding: 3rem; margin-top: 3rem;
+    position: relative; overflow: hidden;
+  }
+  .ai-section::after {
+    content: 'AI';
+    position: absolute; right: -20px; top: -30px;
+    font-size: 10rem; font-weight: 800;
+    color: rgba(0,229,255,0.03); pointer-events: none;
+    letter-spacing: -0.05em;
+  }
+  .ai-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 2rem; }
+  .ai-item { }
+  .ai-item-icon { font-size: 1.5rem; margin-bottom: 0.75rem; }
+  .ai-item h4 { font-size: 0.85rem; font-weight: 700; margin-bottom: 0.4rem; }
+  .ai-item p { font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); line-height: 1.6; }
+
+  /* CERTIFICATIONS */
+  .cert-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem; margin-top: 3rem;
+  }
+  .cert-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px; padding: 1.5rem;
+    transition: all 0.2s;
+  }
+  .cert-card:hover { border-color: rgba(0,229,255,0.3); transform: translateY(-2px); }
+  .cert-card-icon { color: var(--accent); font-size: 1.2rem; margin-bottom: 0.75rem; }
+  .cert-card p { font-size: 0.8rem; font-weight: 600; line-height: 1.4; }
+
+  /* CONTACT */
+  .contact-section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px; padding: 4rem;
+    text-align: center;
+  }
+  .contact-email {
+    font-size: clamp(0.9rem, 2.5vw, 2rem);
+    font-weight: 800; letter-spacing: -0.02em;
+    color: var(--accent); text-decoration: none;
+    display: block; margin: 1.5rem auto;
+    transition: opacity 0.2s;
+    word-break: break-all;
+    max-width: 100%;
+  }
+  .contact-email:hover { opacity: 0.7; }
+  .contact-links { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
+  .contact-link {
+    font-family: var(--font-mono); font-size: 0.75rem;
+    color: var(--muted); text-decoration: none;
+    border: 1px solid var(--border); padding: 0.5rem 1.2rem;
+    border-radius: 6px; transition: all 0.2s;
+    display: flex; align-items: center; gap: 0.4rem;
+  }
+  .contact-link:hover { color: var(--accent); border-color: rgba(0,229,255,0.4); }
+
+  /* FOOTER */
+  footer {
+    text-align: center; padding: 2rem 3rem;
+    border-top: 1px solid var(--border);
+    font-family: var(--font-mono); font-size: 0.7rem;
+    color: var(--muted); position: relative; z-index: 1;
+  }
+
+  /* SCROLL REVEAL */
+  .reveal { opacity: 0; transform: translateY(24px); transition: all 0.6s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    .hero, .container { padding-left: 1.5rem; padding-right: 1.5rem; }
+    .divider { margin: 0 1.5rem; }
+    .hero-stats { gap: 1.5rem; }
+    .contact-section { padding: 2rem 1.5rem; }
+    .ai-section { padding: 2rem 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">SHA/</div>
+  <div class="nav-links">
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#ai">AI Work</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">Available for opportunities</div>
+    <h1>Syed<span>Hammad Ali</span></h1>
+    <p class="hero-sub">SQA Automation Engineer · 4+ years building AI-driven QA systems, autonomous test agents, and modern automation workflows using Claude API, Playwright & MCP servers.</p>
+    <div class="hero-actions">
+      <a href="mailto:hammadali633@gmail.com" class="btn-primary">✉ Get in Touch</a>
+      <a href="https://linkedin.com/in/syed-hammad-ali-8ab074151" target="_blank" class="btn-outline">↗ LinkedIn</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">4+</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div>
+        <div class="stat-num">7+</div>
+        <div class="stat-label">Projects Delivered</div>
+      </div>
+      <div>
+        <div class="stat-num">3</div>
+        <div class="stat-label">Companies</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">// 01 — Capabilities</p>
+      <h2 class="section-title">Technical Skills</h2>
+    </div>
+    <div class="skills-grid reveal">
+      <div class="skill-card">
+        <div class="skill-card-icon">🤖</div>
+        <h3>AI & Automation</h3>
+        <div class="skill-tags">
+          <span class="tag accent">Claude API</span>
+          <span class="tag accent">MCP Servers</span>
+          <span class="tag accent">Augment</span>
+          <span class="tag accent">LangSmith</span>
+          <span class="tag">Playwright (Python)</span>
+          <span class="tag">Agentic Workflows</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-icon">🧪</div>
+        <h3>Testing</h3>
+        <div class="skill-tags">
+          <span class="tag">Manual Testing</span>
+          <span class="tag">Automation Testing</span>
+          <span class="tag">Functional Testing</span>
+          <span class="tag">API Testing</span>
+          <span class="tag">Performance Testing</span>
+          <span class="tag">Regression Testing</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-icon">🛠️</div>
+        <h3>Tools & Platforms</h3>
+        <div class="skill-tags">
+          <span class="tag">Jira</span>
+          <span class="tag">Azure DevOps</span>
+          <span class="tag">TestRail</span>
+          <span class="tag">Postman</span>
+          <span class="tag">JMeter</span>
+          <span class="tag">Mixpanel</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-icon">💾</div>
+        <h3>Data & Design</h3>
+        <div class="skill-tags">
+          <span class="tag green">SQL Server</span>
+          <span class="tag green">MySQL</span>
+          <span class="tag">Figma</span>
+          <span class="tag">Zeplin</span>
+          <span class="tag">Git / Bitbucket</span>
+          <span class="tag">Pixel Perfect Testing</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- AI HIGHLIGHT -->
+<section id="ai">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">// 02 — Specialization</p>
+      <h2 class="section-title">AI-Driven QA</h2>
+    </div>
+    <div class="ai-section reveal">
+      <p style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--muted); max-width: 600px; line-height: 1.7;">
+        Pioneering the intersection of AI and quality assurance — building autonomous agents that test, benchmark, and validate software without human bottlenecks.
+      </p>
+      <div class="ai-grid">
+        <div class="ai-item">
+          <div class="ai-item-icon">⚡</div>
+          <h4>Autonomous QA Agents</h4>
+          <p>Built end-to-end AI QA agents using Claude API with custom agentic skills that fully automate complex testing procedures.</p>
+        </div>
+        <div class="ai-item">
+          <div class="ai-item-icon">🔗</div>
+          <h4>MCP Server Integration</h4>
+          <p>Integrated Playwright with MCP servers to eliminate repetitive manual QA tasks and significantly reduce execution time.</p>
+        </div>
+        <div class="ai-item">
+          <div class="ai-item-icon">📊</div>
+          <h4>LLM Quality Benchmarking</h4>
+          <p>Evaluated RAG-based prompt quality using LangSmith, establishing baselines to measure and improve LLM output accuracy.</p>
+        </div>
+        <div class="ai-item">
+          <div class="ai-item-icon">🚀</div>
+          <h4>Performance Automation</h4>
+          <p>Developed agentic performance benchmarking scripts using Apache JMeter for enterprise-scale products like PureVPN.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">// 03 — Career</p>
+      <h2 class="section-title">Experience</h2>
+    </div>
+    <div class="exp-list">
+      <div class="exp-item reveal">
+        <div class="exp-header">
+          <div>
+            <div class="exp-title">SQA Automation Engineer</div>
+            <div class="exp-company">Disrupt.com (formerly Gaditek)</div>
+          </div>
+          <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
+            <span class="current-badge">● CURRENT</span>
+            <span class="exp-date">09/2023 – Present</span>
+          </div>
+        </div>
+        <ul class="exp-bullets">
+          <li>Built autonomous AI QA Agent for Wellows using Claude API with custom agentic skills and workflows — fully automated complex testing end-to-end.</li>
+          <li>Eliminated repetitive manual QA for Vettio by scripting automated workflows via Augment and MCP servers with Playwright.</li>
+          <li>Expanded AI-driven QA coverage to PureVPN with agentic test workflows and JMeter performance benchmarking scripts.</li>
+          <li>Delivered full regression and functional test coverage for Savyour web platform, automating E2E test suites.</li>
+          <li>Evaluated RAG-based prompt quality using LangSmith, establishing benchmarking baselines for LLM output accuracy.</li>
+          <li>Conducted API testing via Postman and tracked event data integrity through Mixpanel.</li>
+        </ul>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-header">
+          <div>
+            <div class="exp-title">Associate SQA Engineer</div>
+            <div class="exp-company">Shispare Pvt. Ltd.</div>
+          </div>
+          <span class="exp-date">03/2023 – 08/2023</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Conducted detailed manual testing and created structured bug reports for sprint-based delivery cycles.</li>
+          <li>Collaborated cross-functionally with developers, designers, and product teams for QA alignment.</li>
+          <li>Executed end-to-end manual testing flows for warehouse management projects.</li>
+        </ul>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-header">
+          <div>
+            <div class="exp-title">Junior SQA Engineer</div>
+            <div class="exp-company">Kalsoft — Karachi</div>
+          </div>
+          <span class="exp-date">02/2022 – 03/2023</span>
+        </div>
+        <ul class="exp-bullets">
+          <li>Created and maintained test cases in TestRail for Jazz People App and Jazz Business Assurance App.</li>
+          <li>Conducted web application testing and database validation to ensure data integrity.</li>
+          <li>Executed exploratory testing of early-stage software, identifying critical usability issues before beta.</li>
+          <li>Engaged with client feedback to reproduce and escalate customer-facing issues.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CERTIFICATIONS -->
+<section id="certs">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">// 04 — Learning</p>
+      <h2 class="section-title">Certifications</h2>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card reveal">
+        <div class="cert-card-icon">🎓</div>
+        <p>Foundations of Prompt Engineering</p>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-card-icon">🎓</div>
+        <p>Introduction to API Testing with Postman</p>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-card-icon">🎓</div>
+        <p>API Testing and Basic Overview of JMeter</p>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-card-icon">🎓</div>
+        <p>Introduction to GitHub & Copilot</p>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-card-icon">🎓</div>
+        <p>QA Fundamentals</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-section reveal">
+      <p class="section-label" style="text-align:center;">// 05 — Let's Connect</p>
+      <h2 class="section-title" style="font-size: clamp(1.8rem, 4vw, 2.8rem);">Open to New Opportunities</h2>
+      <a href="mailto:hammadali633@gmail.com" class="contact-email">hammadali633@gmail.com</a>
+      <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted);">📍 Karachi, Pakistan · +92 343 2169344</p>
+      <div class="contact-links">
+        <a href="https://linkedin.com/in/syed-hammad-ali-8ab074151" target="_blank" class="contact-link">↗ LinkedIn</a>
+        <a href="mailto:hammadali633@gmail.com" class="contact-link">✉ Email</a>
+        <a href="tel:+923432169344" class="contact-link">📞 Call</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Syed Hammad Ali — SQA Automation Engineer · Karachi, Pakistan</p>
+</footer>
+
+<script>
+  // Cursor
+  const cursor = document.getElementById('cursor');
+  const ring = document.getElementById('cursorRing');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+  function animateCursor() {
+    cursor.style.left = mx - 5 + 'px'; cursor.style.top = my - 5 + 'px';
+    rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
+    ring.style.left = rx - 18 + 'px'; ring.style.top = ry - 18 + 'px';
+    requestAnimationFrame(animateCursor);
+  }
+  animateCursor();
+  document.querySelectorAll('a, button').forEach(el => {
+    el.addEventListener('mouseenter', () => { cursor.style.transform = 'scale(2)'; ring.style.transform = 'scale(1.5)'; });
+    el.addEventListener('mouseleave', () => { cursor.style.transform = 'scale(1)'; ring.style.transform = 'scale(1)'; });
+  });
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
